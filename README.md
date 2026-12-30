@@ -4,7 +4,7 @@
 
 **AI support triage with read-only tools, guardrails enforced in code, a person approving every reply, and evals.**
 
-**[Live demo →](https://triage-desk.vercel.app)**
+**[Live demo →](https://triage-desk-ashen.vercel.app)**
 
 The inbox belongs to Papercrane Books, a fictional online bookstore. Ten realistic emails cover:
 - a refund inside the policy window, and one outside it;
@@ -34,7 +34,7 @@ The model's two steps, the plan and the draft, were written by Claude during dev
 
 ## Evals
 
-Visit **[/evals](https://triage-desk.vercel.app/evals)**, or run `npm run evals`. Both compute the results live:
+Visit **[/evals](https://triage-desk-ashen.vercel.app/evals)**, or run `npm run evals`. Both compute the results live:
 
 - **10 tickets, 75 assertions.** For each ticket, the assertions cover:
   - the expected intent;
